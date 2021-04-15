@@ -11,3 +11,5 @@ H0: No instantaneous causality between "realgdp" and "realcons, realinv"
 Test statistic: c = 86.5484
 pval-Chi( c; 2) = 0.0000 
 
+
+# updated 2021-04-15T11:57:10
