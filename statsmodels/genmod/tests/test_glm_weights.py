@@ -975,3 +975,5 @@ def test_poisson_residuals():
     assert_allclose(res_poi_e.resid_deviance, res_poi_w.resid_deviance)
     assert_allclose(res_poi_e.resid_anscombe, res_poi_w.resid_anscombe)
     assert_allclose(res_poi_e.resid_anscombe_unscaled, res_poi_w.resid_anscombe)
+
+# updated 2022-01-04T13:38:01
