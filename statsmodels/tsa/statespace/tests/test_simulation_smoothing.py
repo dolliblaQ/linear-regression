@@ -830,3 +830,5 @@ def test_nan():
     print("Simulated values:")
     print(np.mean(out, axis=0))
     print(np.var(out, axis=0).round(6))
+
+# updated 2024-02-18T07:46:19
