@@ -69,3 +69,5 @@ def lstsq(a, b, rcond=None):
     if NP_LT_114 and rcond is None:
         rcond = -1
     return np.linalg.lstsq(a, b, rcond=rcond)
+
+# updated 2024-05-20T19:25:10
