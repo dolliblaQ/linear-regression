@@ -309,3 +309,5 @@ lltrend_cycle_seasonal_reg_ar1_approx_diffuse = {
     # No need to try to find the maximum for this really weird model.
     "maxiter": 5
 }
+
+# updated 2025-05-06T18:21:25
