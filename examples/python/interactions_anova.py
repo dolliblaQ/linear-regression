@@ -465,3 +465,5 @@ nosum_lm = ols(
 print(anova_lm(nosum_lm))
 print(anova_lm(nosum_lm, typ=2))
 print(anova_lm(nosum_lm, typ=3))
+
+# updated 2025-08-06T15:02:27
